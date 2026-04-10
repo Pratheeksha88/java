@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-01-30%2012-06-44.png" added="2026-01-30T06:36:44.533748Z" modified="2026-03-27T06:39:00.414749Z" visited="2026-01-30T06:36:44.533748Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2026-01-30T06:36:44.533749Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-27T06:39:00.410018Z" count="5"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-27T06:39:00.414748Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Observation_Pg5.pdf" added="2026-02-27T06:18:20.271135Z" modified="2026-02-27T06:18:20.521200Z" visited="2026-02-27T06:18:20.271135Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:18:20.271136Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:18:20.521199Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Downloads/Observation_Pg5.pdf" added="2026-02-27T06:19:21.895187Z" modified="2026-02-27T06:23:43.594433Z" visited="2026-02-27T06:19:21.895188Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:23:43.594432Z" count="2"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:23:43.589748Z" count="2"/>
+          <bookmark:application name="Document Viewer" exec="&apos;evince %u&apos;" modified="2026-02-27T06:19:39.324728Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2011-57-03.png" added="2026-02-27T06:53:57.486114Z" modified="2026-02-27T06:53:57.490603Z" visited="2026-02-27T06:53:57.486114Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486115Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490602Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-00-01.png" added="2026-02-27T06:53:57.486117Z" modified="2026-02-27T06:53:57.490599Z" visited="2026-02-27T06:53:57.486117Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486117Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490598Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-00-47.png" added="2026-02-27T06:53:57.486119Z" modified="2026-02-27T06:53:57.490594Z" visited="2026-02-27T06:53:57.486119Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486120Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490593Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-05-17.png" added="2026-02-27T06:53:57.486121Z" modified="2026-02-27T06:53:57.490610Z" visited="2026-02-27T06:53:57.486121Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486122Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490609Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-08-14.png" added="2026-02-27T06:53:57.486127Z" modified="2026-02-27T06:53:57.490606Z" visited="2026-02-27T06:53:57.486127Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486128Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490606Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-09-10.png" added="2026-02-27T06:53:57.486130Z" modified="2026-02-27T06:53:57.490614Z" visited="2026-02-27T06:53:57.486130Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486130Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490613Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-09-21.png" added="2026-02-27T06:53:57.486134Z" modified="2026-02-27T06:53:57.490618Z" visited="2026-02-27T06:53:57.486134Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486134Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490617Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-09-45.png" added="2026-02-27T06:53:57.486136Z" modified="2026-02-27T06:53:57.490622Z" visited="2026-02-27T06:53:57.486136Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486137Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490621Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-10-25.png" added="2026-02-27T06:53:57.486138Z" modified="2026-02-27T06:53:57.490626Z" visited="2026-02-27T06:53:57.486139Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486139Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490626Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-11-54.png" added="2026-02-27T06:53:57.486140Z" modified="2026-02-27T06:53:57.490631Z" visited="2026-02-27T06:53:57.486140Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486141Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490630Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-12-38.png" added="2026-02-27T06:53:57.486142Z" modified="2026-02-27T06:53:57.490639Z" visited="2026-02-27T06:53:57.486142Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486142Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490638Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-13-33.png" added="2026-02-27T06:53:57.486144Z" modified="2026-02-27T06:53:57.490635Z" visited="2026-02-27T06:53:57.486145Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486146Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490634Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-14-36.png" added="2026-02-27T06:53:57.486147Z" modified="2026-02-27T06:53:57.490654Z" visited="2026-02-27T06:53:57.486147Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486148Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490653Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-17-18.png" added="2026-02-27T06:53:57.486149Z" modified="2026-02-27T06:53:57.490642Z" visited="2026-02-27T06:53:57.486149Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486149Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490642Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-20-29.png" added="2026-02-27T06:53:57.486151Z" modified="2026-02-27T06:53:57.490646Z" visited="2026-02-27T06:53:57.486151Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486151Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490645Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-21-01.png" added="2026-02-27T06:53:57.486153Z" modified="2026-02-27T06:53:57.490650Z" visited="2026-02-27T06:53:57.486153Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486153Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490649Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-22-09.png" added="2026-02-27T06:53:57.486154Z" modified="2026-02-27T06:53:57.490657Z" visited="2026-02-27T06:53:57.486155Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486155Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490657Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-22-32.png" added="2026-02-27T06:53:57.486156Z" modified="2026-02-27T06:53:57.490661Z" visited="2026-02-27T06:53:57.486156Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486156Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490660Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-02-27%2012-22-49.png" added="2026-02-27T06:53:57.486158Z" modified="2026-02-27T06:53:57.490691Z" visited="2026-02-27T06:53:57.486158Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T06:53:57.486158Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T06:53:57.490665Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/MyMavenApp/src/test/java/com/example/AppTest.java" added="2026-03-06T06:44:45.218077Z" modified="2026-03-06T06:44:47.447842Z" visited="2026-03-06T06:44:45.218077Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-java"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gedit %U&apos;" modified="2026-03-06T06:44:45.218078Z" count="1"/>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-03-06T06:44:47.447841Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/token" added="2026-03-06T07:19:08.044783Z" modified="2026-03-06T07:19:08.307833Z" visited="2026-03-06T07:19:08.044784Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-03-06T07:19:08.307831Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-06%2011-50-09.png" added="2026-03-06T07:34:39.731876Z" modified="2026-03-06T07:34:39.738207Z" visited="2026-03-06T07:34:39.731876Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-06T07:34:39.731877Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-06T07:34:39.738205Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-06%2011-55-45.png" added="2026-03-06T07:34:39.731890Z" modified="2026-03-06T07:34:39.738214Z" visited="2026-03-06T07:34:39.731890Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-06T07:34:39.731890Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-06T07:34:39.738213Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-06%2012-16-14.png" added="2026-03-06T07:34:39.731893Z" modified="2026-03-06T07:34:39.738231Z" visited="2026-03-06T07:34:39.731894Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-06T07:34:39.731894Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-06T07:34:39.738229Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-06%2012-20-53.png" added="2026-03-06T07:34:39.731896Z" modified="2026-03-06T07:34:39.738220Z" visited="2026-03-06T07:34:39.731897Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-06T07:34:39.731897Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-06T07:34:39.738220Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-06%2012-23-01.png" added="2026-03-06T07:34:39.731900Z" modified="2026-03-06T07:34:39.738226Z" visited="2026-03-06T07:34:39.731900Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-06T07:34:39.731901Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-06T07:34:39.738224Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-06%2012-23-45.png" added="2026-03-06T07:34:39.731903Z" modified="2026-03-06T07:34:39.738236Z" visited="2026-03-06T07:34:39.731903Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-06T07:34:39.731904Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-06T07:34:39.738235Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-06%2012-24-15.png" added="2026-03-06T07:34:39.731907Z" modified="2026-03-06T07:34:39.738240Z" visited="2026-03-06T07:34:39.731907Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-06T07:34:39.731907Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-06T07:34:39.738240Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-06%2012-24-39.png" added="2026-03-06T07:34:39.731909Z" modified="2026-03-06T07:34:39.738255Z" visited="2026-03-06T07:34:39.731910Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-06T07:34:39.731910Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-06T07:34:39.738255Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-06%2012-27-40.png" added="2026-03-06T07:34:39.731925Z" modified="2026-03-06T07:36:20.735608Z" visited="2026-03-06T07:34:39.731926Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-06T07:36:20.731043Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-06T07:36:20.735607Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-06%2012-28-10.png" added="2026-03-06T07:34:39.731929Z" modified="2026-03-06T07:36:20.735601Z" visited="2026-03-06T07:34:39.731930Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-06T07:36:20.731041Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-06T07:36:20.735601Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-06%2012-34-51.png" added="2026-03-06T07:34:39.731933Z" modified="2026-03-06T07:36:20.735604Z" visited="2026-03-06T07:34:39.731933Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-06T07:36:20.731039Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-06T07:36:20.735603Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-06%2012-37-20.png" added="2026-03-06T07:34:39.731940Z" modified="2026-03-06T07:36:20.735598Z" visited="2026-03-06T07:34:39.731940Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-06T07:36:20.731037Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-06T07:36:20.735598Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-06%2012-53-17.png" added="2026-03-06T07:34:39.731943Z" modified="2026-03-06T07:36:20.735595Z" visited="2026-03-06T07:34:39.731943Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-06T07:36:20.731036Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-06T07:36:20.735594Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-06%2012-57-39.png" added="2026-03-06T07:34:39.731946Z" modified="2026-03-06T07:36:20.735591Z" visited="2026-03-06T07:34:39.731946Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-06T07:36:20.731034Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-06T07:36:20.735590Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-06%2013-03-49.png" added="2026-03-06T07:34:39.731948Z" modified="2026-03-06T07:36:20.735586Z" visited="2026-03-06T07:34:39.731949Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-06T07:36:20.731029Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-06T07:36:20.735585Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Downloads/Observation_pg7.pdf" added="2026-03-27T06:17:59.996032Z" modified="2026-03-27T06:19:03.671716Z" visited="2026-03-27T06:17:59.996033Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-27T06:19:03.671715Z" count="2"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-27T06:19:03.666873Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-27%2011-53-36.png" added="2026-03-27T06:36:23.239831Z" modified="2026-03-27T06:36:23.244724Z" visited="2026-03-27T06:36:23.239831Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-27T06:36:23.239831Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-27T06:36:23.244723Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-27%2012-01-41.png" added="2026-03-27T06:36:23.239834Z" modified="2026-03-27T06:36:23.244729Z" visited="2026-03-27T06:36:23.239834Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-27T06:36:23.239834Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-27T06:36:23.244729Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-27%2012-02-41.png" added="2026-03-27T06:36:23.239836Z" modified="2026-03-27T06:36:23.244727Z" visited="2026-03-27T06:36:23.239836Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-27T06:36:23.239837Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-27T06:36:23.244726Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-27%2012-03-16.png" added="2026-03-27T06:36:23.239839Z" modified="2026-03-27T06:36:23.244732Z" visited="2026-03-27T06:36:23.239839Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-27T06:36:23.239839Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-27T06:36:23.244732Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-27%2012-04-19.png" added="2026-03-27T06:36:23.239840Z" modified="2026-03-27T06:36:23.244717Z" visited="2026-03-27T06:36:23.239841Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-27T06:36:23.239841Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-27T06:36:23.244717Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-27%2012-05-01.png" added="2026-03-27T06:36:23.239842Z" modified="2026-03-27T06:36:23.244721Z" visited="2026-03-27T06:36:23.239842Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-27T06:36:23.239843Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-27T06:36:23.244720Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-27%2012-07-46.png" added="2026-03-27T06:39:00.410023Z" modified="2026-03-27T06:39:00.414758Z" visited="2026-03-27T06:39:00.410023Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-27T06:39:00.410023Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-27T06:39:00.414757Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-27%2012-08-18.png" added="2026-03-27T06:39:00.410025Z" modified="2026-03-27T06:40:51.513858Z" visited="2026-03-27T06:39:00.410025Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-27T06:40:51.507036Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-27T06:40:51.513856Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Pictures/Screenshots/Screenshot%20from%202026-03-27%2012-11-26.png" added="2026-03-27T06:41:51.667702Z" modified="2026-03-27T06:41:51.674376Z" visited="2026-03-27T06:41:51.667702Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-27T06:41:51.667718Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-27T06:41:51.674375Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pratheeksha75/Downloads/Quiz_Results_2026-03-27.pdf" added="2026-03-27T06:52:56.233754Z" modified="2026-03-27T06:52:56.238475Z" visited="2026-03-27T06:52:56.233755Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-27T06:52:56.233756Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-27T06:52:56.238473Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

@@ -1,0 +1,567 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 3551
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 20 Tf
+23. TL
+0. g
+42.5196850393700814 799.3703149606299121 Td
+(Quiz Results: DevOps) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.392 g
+42.5196850393700814 771.0238582677164914 Td
+(Pratheeksha Pandije) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+42.5196850393700814 748.346692913385823 Td
+(Score: 5/6) Tj
+ET
+1.4173228346456694 w
+42.5196850393700814 725.6695275590550409 m
+552.7603149606298985 725.6695275590550409 l
+S
+BT
+/F1 10 Tf
+11.5 TL
+0.392 g
+42.5196850393700814 697.3230708661417339 Td
+(Question 1) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0.392 g
+42.5196850393700814 680.3151968503937042 Td
+(Maven follows which design principle?) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 651.9687401574802834 Td
+(A. A. Configuration over coding) Tj
+ET
+BT
+/F10 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 637.7955118110235162 Td
+(B. B. Convention over configuration) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 623.6222834645668627 Td
+(C. C. Task over lifecycle) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 609.4490551181102092 Td
+(D. D. Script over standard) Tj
+ET
+0.78 G
+0.8503937007874016 w
+42.5196850393700814 566.9293700787401349 m
+552.7603149606298985 566.9293700787401349 l
+S
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+42.5196850393700814 544.2522047244094665 Td
+(Question 2) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0.392 g
+42.5196850393700814 527.2443307086614368 Td
+(Why are build automation tools important in large projects?) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 498.8978740157479592 Td
+(A. A. They reduce manual errors) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 484.7246456692913057 Td
+(B. B. They standardize the build process) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 470.5514173228345953 Td
+(C. C. They save developer time) Tj
+ET
+BT
+/F10 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 456.378188976377885 Td
+(D. D. All of the above) Tj
+ET
+0.78 G
+0.8503937007874016 w
+42.5196850393700814 413.8585039370078107 m
+552.7603149606298985 413.8585039370078107 l
+S
+BT
+/F10 10 Tf
+11.5 TL
+0.392 g
+42.5196850393700814 391.1813385826770855 Td
+(Question 3) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0.392 g
+42.5196850393700814 374.1734645669290558 Td
+(If a project needs custom build logic and speed, which tool is preferred?) Tj
+T* () Tj
+T* () Tj
+T* () Tj
+T* () Tj
+ET
+BT
+/F10 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 289.1340944881889072 Td
+(A. A. Maven) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 274.9608661417322537 Td
+(B. B. Gradle) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 260.7876377952754865 Td
+(C. C. Ant) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 246.614409448818833 Td
+(D. D. None) Tj
+ET
+0.78 G
+0.8503937007874016 w
+42.5196850393700814 204.0947244094487303 m
+552.7603149606298985 204.0947244094487303 l
+S
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+42.5196850393700814 181.4175590551179766 Td
+(Question 4) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0.392 g
+42.5196850393700814 164.4096850393699469 Td
+(What does artifactId represent?) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 136.0632283464566399 Td
+(A. Version of the project) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 121.8899999999998727 Td
+(B. Output folder) Tj
+ET
+BT
+/F10 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 107.7167716535432191 Td
+(C. Project/module name) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 93.5435433070865656 Td
+(D. Plugin name) Tj
+ET
+0.78 G
+0.8503937007874016 w
+42.5196850393700814 51.0238582677164274 m
+552.7603149606298985 51.0238582677164274 l
+S
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 1575
+>>
+stream
+0.8503937007874016 w
+0.78 G
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+42.5196850393700814 799.3703149606299121 Td
+(Question 5) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0.392 g
+42.5196850393700814 782.3624409448818824 Td
+(Maven project dependencies are uniquely identified by:) Tj
+T* () Tj
+T* () Tj
+T* () Tj
+T* () Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 697.3230708661417339 Td
+(A. A. projectName:version) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 683.1498425196850803 Td
+(B. B. package:class) Tj
+ET
+BT
+/F10 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 668.9766141732283131 Td
+(C. C. groupId:artifactId:version) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 654.8033858267716596 Td
+(D. D. module:name) Tj
+ET
+0.78 G
+0.8503937007874016 w
+42.5196850393700814 612.2837007874014716 m
+552.7603149606298985 612.2837007874014716 l
+S
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+42.5196850393700814 589.6065354330708033 Td
+(Question 6) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0.392 g
+42.5196850393700814 572.5986614173227736 Td
+(What is a Maven plugin?) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 544.2522047244094665 Td
+(A. External library) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 530.0789763779526993 Td
+(B.  Java class) Tj
+ET
+BT
+/F10 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 515.9057480314959321 Td
+(C. Tool that performs build tasks) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 501.7325196850393354 Td
+(D. IDE feature) Tj
+ET
+0.78 G
+0.8503937007874016 w
+42.5196850393700814 459.2128346456692043 m
+552.7603149606298985 459.2128346456692043 l
+S
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R ]
+/Count 2
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+/F7 13 0 R
+/F8 14 0 R
+/F9 15 0 R
+/F10 16 0 R
+/F11 17 0 R
+/F12 18 0 R
+/F13 19 0 R
+/F14 20 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+21 0 obj
+<<
+/Producer (jsPDF 2.5.1)
+/CreationDate (D:20260213122550+05'30')
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000005519 00000 n 
+0000007344 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000003755 00000 n 
+0000003892 00000 n 
+0000005582 00000 n 
+0000005707 00000 n 
+0000005837 00000 n 
+0000005970 00000 n 
+0000006108 00000 n 
+0000006232 00000 n 
+0000006361 00000 n 
+0000006493 00000 n 
+0000006629 00000 n 
+0000006757 00000 n 
+0000006884 00000 n 
+0000007013 00000 n 
+0000007146 00000 n 
+0000007248 00000 n 
+0000007594 00000 n 
+0000007680 00000 n 
+trailer
+<<
+/Size 23
+/Root 22 0 R
+/Info 21 0 R
+/ID [ <98F806A269B56C2A19AB99842C0727C9> <98F806A269B56C2A19AB99842C0727C9> ]
+>>
+startxref
+7784
+%%EOF

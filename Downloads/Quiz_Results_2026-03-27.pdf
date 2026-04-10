@@ -1,0 +1,559 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 3519
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 20 Tf
+23. TL
+0. g
+42.5196850393700814 799.3703149606299121 Td
+(Quiz Results: DevOps) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.392 g
+42.5196850393700814 771.0238582677164914 Td
+(Pratheeksha K) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+42.5196850393700814 748.346692913385823 Td
+(Score: 6/6) Tj
+ET
+1.4173228346456694 w
+42.5196850393700814 725.6695275590550409 m
+552.7603149606298985 725.6695275590550409 l
+S
+BT
+/F1 10 Tf
+11.5 TL
+0.392 g
+42.5196850393700814 697.3230708661417339 Td
+(Question 1) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0.392 g
+42.5196850393700814 680.3151968503937042 Td
+(By default, Jenkins runs on which port?) Tj
+ET
+BT
+/F10 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 651.9687401574802834 Td
+(A. 8080) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 637.7955118110235162 Td
+(B. 80) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 623.6222834645668627 Td
+(C. 443) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 609.4490551181102092 Td
+(D. 9090) Tj
+ET
+0.78 G
+0.8503937007874016 w
+42.5196850393700814 566.9293700787401349 m
+552.7603149606298985 566.9293700787401349 l
+S
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+42.5196850393700814 544.2522047244094665 Td
+(Question 2) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0.392 g
+42.5196850393700814 527.2443307086614368 Td
+(Which Docker command is used to create and run a Jenkins container for the first time?) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 498.8978740157479592 Td
+(A. docker start jenkins) Tj
+ET
+BT
+/F10 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 484.7246456692913057 Td
+(B. docker run jenkins/jenkins:lts) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 470.5514173228345953 Td
+(C. docker build jenkins) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 456.378188976377885 Td
+(D. docker install jenkins) Tj
+ET
+0.78 G
+0.8503937007874016 w
+42.5196850393700814 413.8585039370078107 m
+552.7603149606298985 413.8585039370078107 l
+S
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+42.5196850393700814 391.1813385826770855 Td
+(Question 3) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0.392 g
+42.5196850393700814 374.1734645669290558 Td
+(What is Jenkins primarily used for?) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 345.8270078740156919 Td
+(A. Database management) Tj
+ET
+BT
+/F10 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 331.6537795275589815 Td
+(B. Continuous Integration and Continuous Delivery) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 317.480551181102328 Td
+(C. Operating system virtualization) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 303.3073228346455608 Td
+(D. Programming language execution) Tj
+ET
+0.78 G
+0.8503937007874016 w
+42.5196850393700814 260.7876377952754865 m
+552.7603149606298985 260.7876377952754865 l
+S
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+42.5196850393700814 238.1104724409448181 Td
+(Question 4) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0.392 g
+42.5196850393700814 221.1025984251967884 Td
+(What is required to unlock Jenkins during the first setup?) Tj
+ET
+BT
+/F10 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 192.7561417322833677 Td
+(A. Admin password from a file) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 178.5829133858267141 Td
+(B. Database connection) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 164.4096850393699469 Td
+(C. Maven installation) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 150.2364566929132934 Td
+(D. SSH key) Tj
+ET
+0.78 G
+0.8503937007874016 w
+42.5196850393700814 107.7167716535432049 m
+552.7603149606298985 107.7167716535432049 l
+S
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 1545
+>>
+stream
+0.8503937007874016 w
+0.78 G
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+42.5196850393700814 799.3703149606299121 Td
+(Question 5) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0.392 g
+42.5196850393700814 782.3624409448818824 Td
+(Jenkins is written in which programming language?) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 754.0159842519684616 Td
+(A. Python) Tj
+ET
+BT
+/F10 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 739.8427559055118081 Td
+(B. Java) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 725.6695275590550409 Td
+(C. C++) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 711.4962992125983874 Td
+(D. Go) Tj
+ET
+0.78 G
+0.8503937007874016 w
+42.5196850393700814 668.9766141732283131 m
+552.7603149606298985 668.9766141732283131 l
+S
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+42.5196850393700814 646.2994488188976447 Td
+(Question 6) Tj
+ET
+BT
+/F9 9 Tf
+10.3499999999999996 TL
+0.392 g
+42.5196850393700814 629.291574803149615 Td
+(Where is the initial Jenkins admin password typically stored?) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 600.9451181102361943 Td
+(A. /etc/jenkins/password.txt) Tj
+ET
+BT
+/F10 10 Tf
+11.5 TL
+0. g
+51.0236220472441033 586.7718897637794271 Td
+(B. /var/jenkins_home/secrets/initialAdminPassword) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 572.5986614173227736 Td
+(C. /home/admin/password) Tj
+ET
+BT
+/F9 10 Tf
+11.5 TL
+0.392 g
+51.0236220472441033 558.42543307086612 Td
+(D. /opt/jenkins/config) Tj
+ET
+0.78 G
+0.8503937007874016 w
+42.5196850393700814 515.9057480314960458 m
+552.7603149606298985 515.9057480314960458 l
+S
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R ]
+/Count 2
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+/F7 13 0 R
+/F8 14 0 R
+/F9 15 0 R
+/F10 16 0 R
+/F11 17 0 R
+/F12 18 0 R
+/F13 19 0 R
+/F14 20 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+21 0 obj
+<<
+/Producer (jsPDF 2.5.1)
+/CreationDate (D:20260327122204+05'30')
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000005457 00000 n 
+0000007282 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000003723 00000 n 
+0000003860 00000 n 
+0000005520 00000 n 
+0000005645 00000 n 
+0000005775 00000 n 
+0000005908 00000 n 
+0000006046 00000 n 
+0000006170 00000 n 
+0000006299 00000 n 
+0000006431 00000 n 
+0000006567 00000 n 
+0000006695 00000 n 
+0000006822 00000 n 
+0000006951 00000 n 
+0000007084 00000 n 
+0000007186 00000 n 
+0000007532 00000 n 
+0000007618 00000 n 
+trailer
+<<
+/Size 23
+/Root 22 0 R
+/Info 21 0 R
+/ID [ <EAE30165DBE1A25C96E573B7D785781F> <EAE30165DBE1A25C96E573B7D785781F> ]
+>>
+startxref
+7722
+%%EOF

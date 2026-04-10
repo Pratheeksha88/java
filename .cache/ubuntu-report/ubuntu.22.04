@@ -1,0 +1,62 @@
+{
+  "Version": "22.04",
+  "OEM": {
+    "Vendor": "Acer",
+    "Product": "Veriton M200-H610",
+    "Family": "H610"
+  },
+  "BIOS": {
+    "Vendor": "Acer",
+    "Version": "P21-A1"
+  },
+  "Arch": "amd64",
+  "HwCap": "x86-64-v3",
+  "GPU": [
+    {
+      "Vendor": "10de",
+      "Model": "0f02"
+    }
+  ],
+  "RAM": 16,
+  "Partitions": [
+    206,
+    0.1
+  ],
+  "Screens": [
+    {
+      "Size": "430mmx240mm",
+      "Resolution": "1600x900",
+      "Frequency": "59.95"
+    }
+  ],
+  "Autologin": false,
+  "LivePatch": false,
+  "Session": {
+    "DE": "ubuntu:GNOME",
+    "Name": "ubuntu",
+    "Type": "wayland"
+  },
+  "Language": "en_IN",
+  "Timezone": "Asia/Kolkata",
+  "Install": {
+    "Media": "Ubuntu 22.04.2 LTS \"Jammy Jellyfish\" - Release amd64 (20230223)",
+    "Type": "GTK",
+    "OEM": false,
+    "PartitionMethod": "resize_use_free",
+    "DownloadUpdates": true,
+    "Language": "en",
+    "Minimal": false,
+    "RestrictedAddons": false,
+    "Stages": {
+      "0": "language",
+      "8": "console_setup",
+      "12": "prepare",
+      "35": "partman",
+      "37": "start_install",
+      "68": "timezone",
+      "81": "usersetup",
+      "98": "user_done",
+      "642": "done"
+    }
+  }
+}
